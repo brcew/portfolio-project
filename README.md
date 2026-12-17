@@ -1,6 +1,15 @@
 # Shahul Hussain — Personal Portfolio
 
-A React + Vite + Tailwind CSS implementation of the Google Stitch desktop and mobile portfolio designs for **Shahul Hussain** (`Aspiring AI/ML Engineer | Generative AI Developer`).
+A React + Vite + Tailwind CSS portfolio for **Shahul Hussain** (`Aspiring AI/ML Engineer | Generative AI Developer`), built from a Google Stitch dark editorial design with selective Liquid Glass surfaces and an interactive 3D particle portrait.
+
+**Live Portfolio:** https://portfolio-project-lemon-chi.vercel.app  
+**GitHub Repository:** https://github.com/brcew/portfolio-project  
+**Deployed on:** Vercel (auto-deploys on push to `main`)
+
+## Live Project Demos
+
+- **Kubernetes Pod Failure Prediction:** https://pod-failure-prediction-1.onrender.com/
+- **AI Intrusion Response System:** https://huggingface.co/spaces/brcew/AI-Intrusion-Response-System
 
 ## Project Structure
 
@@ -23,11 +32,14 @@ portfolio-project/
 │   │   ├── TechStack.jsx               # Section 04: Tech Stack
 │   │   ├── Journey.jsx                 # Section 05: My Journey
 │   │   ├── Exploring.jsx               # Section 06: What's Next?
-│   │   └── ContactFooter.jsx           # Section 07: Contact & Footer
+│   │   ├── ContactFooter.jsx           # Section 07: Contact & Footer
+│   │   └── FloatingBackToTop.jsx       # Floating Liquid Glass back-to-top pill
 │   ├── config/
 │   │   └── personalInfo.js             # Editable personal info, links, projects & content
+│   ├── hooks/
+│   │   └── useReveal.js                # IntersectionObserver scroll-reveal hook
 │   ├── App.jsx
-│   ├── index.css                       # Stitch Tailwind v4 theme tokens & utilities
+│   ├── index.css                       # Stitch Tailwind v4 theme tokens & Liquid Glass utilities
 │   └── main.jsx
 ├── index.html
 ├── package.json
