@@ -7,6 +7,7 @@ import Journey from './components/Journey';
 import Exploring from './components/Exploring';
 import ContactFooter from './components/ContactFooter';
 import FloatingBackToTop from './components/FloatingBackToTop';
+import AiTwinChat from './components/AiTwinChat';
 
 export default function App() {
   return (
@@ -22,6 +23,7 @@ export default function App() {
         <ContactFooter />
       </main>
       <FloatingBackToTop />
+      <AiTwinChat />
     </div>
   );
 }
